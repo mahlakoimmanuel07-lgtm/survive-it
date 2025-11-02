@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --si-primary: #2563eb; }
+
+.btn { @apply inline-flex items-center justify-center px-3 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-sm font-medium; }
+.btn-primary { background: var(--si-primary); color: white; border-color: var(--si-primary); }
+.btn-ghost { @apply border-slate-200 bg-white hover:bg-slate-50; }
+.btn-secondary { @apply inline-flex items-center justify-center px-3 py-1.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50; }
+.input { @apply w-full px-3 py-2 rounded-xl border border-slate-300 bg-white outline-none focus:ring-2 focus:ring-blue-200; }
+.textarea { @apply w-full px-3 py-2 rounded-2xl border border-slate-300 bg-white outline-none focus:ring-2 focus:ring-blue-200; }
+.card { @apply border rounded-2xl p-4 bg-white; }
+.card-title { @apply text-sm font-semibold mb-2 flex items-center; }
